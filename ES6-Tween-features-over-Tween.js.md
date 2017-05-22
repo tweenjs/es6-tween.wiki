@@ -6,4 +6,6 @@
 * Function tweening if supported even with deep support
 * [Physics easing](https://github.com/michaelvillar/dynamics.js#usage)
 * Plugins compatibility (docs to-do)
+* Composite Context
+* Timeline Context
 * And much much more...
