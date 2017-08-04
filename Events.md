@@ -2,7 +2,7 @@
 
 ### There are 3 type of event listener method and 1 call event method.
 ```javascript
-import TWEEN, { Tween, Easing, Interpolation, emit, on, off } from 'es6-tween';
+import TWEEN, { Tween, Easing, Interpolation } from 'es6-tween';
 const t = new Tween({ x : 0 }).to({ x : 100 }, 2000).start();
 
 // Event "on" example
